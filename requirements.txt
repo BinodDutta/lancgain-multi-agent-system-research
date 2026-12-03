@@ -20,3 +20,6 @@ lxml
 
 # Environment variables
 python-dotenv
+
+# Logging / debugging 
+rich
