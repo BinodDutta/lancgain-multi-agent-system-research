@@ -26,7 +26,7 @@ def build_search_agent():
     )
 
 # Agent Creation: Reading Agent
-def build_search_agent():
+def build_reader_agent():
     #system prmpt refines on how agents work
     system_prompt = '''You are a focused web scraping and content extraction agent.
                        Use the `scrape_url` tool to read and extract detailed information from the provided webpage URLs.
