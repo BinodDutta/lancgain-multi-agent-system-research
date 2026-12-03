@@ -1,0 +1,22 @@
+# Core LLM + Langchain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-classic
+streamlit
+ipykernel
+
+# Tavily Search Tool
+tavily-python
+langchain-tavily
+
+# Web Scraping
+beautifulsoup4
+readability-lxml
+trafilatura
+requests
+lxml
+
+# Environment variables
+python-dotenv
