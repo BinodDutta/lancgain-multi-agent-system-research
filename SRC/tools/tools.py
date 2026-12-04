@@ -93,7 +93,7 @@ def scrape_url(url: str) -> str:
 
         if extracted and len(extracted.strip()) > 200:
             cleaned = re.sub(r'\s+', ' ', extracted).strip()
-            return cleaned[:5000]
+            return cleaned
 
         # Strategy 2 -> Readability
         doc = Document(html)
@@ -116,7 +116,7 @@ def scrape_url(url: str) -> str:
 
         if text and len(text.strip()) > 200:
             cleaned = re.sub(r'\s+', ' ', text).strip()
-            return cleaned[:5000]
+            return cleaned
 
         # Strategy 3: fallback full page extraction
         soup = bs(html, 'html.parser')
@@ -134,7 +134,7 @@ def scrape_url(url: str) -> str:
 
         text = soup.get_text(separator=' ', strip=True)
         cleaned = re.sub(r'\s+', ' ', text).strip()
-        return cleaned[:5000] if cleaned else 'No readable content found'
+        return cleaned if cleaned else 'No readable content found'
 
     except requests.RequestException as e:
         return f'Request error: {e}'

@@ -1,5 +1,6 @@
-from SRC.tools.tools import web_search
-from SRC.tools.tools import scrape_url
+from SRC.pipeline.pipeline import run_research_pipeline
 
-results = scrape_url.invoke({"url": "https://en.wikipedia.org/wiki/Website"})
-print(results)
+topic = 'The impact of GTA VI in US gaming economy.'
+
+run_research_pipeline(topic)
+#6:10
